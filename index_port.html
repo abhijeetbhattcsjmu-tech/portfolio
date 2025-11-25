@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhijeet Bhatt | Software Engineer</title>
+    <style>
+        :root {
+            --primary-color: #0056b3; /* Professional Blue */
+            --secondary-color: #2c3e50; /* Dark Slate */
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #333;
+            --text-light: #666;
+            --accent: #eef2f5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Section */
+        header {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--secondary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: var(--primary-color);
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.95rem;
+        }
+
+        .contact-info a {
+            color: var(--text-light);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .contact-info a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Summary Section */
+        .summary {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        /* Section Headings */
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            margin-top: 40px;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .skill-tag {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Experience Timeline */
+        .job-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .job-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--secondary-color);
+        }
+
+        .company {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .date {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .job-details ul {
+            list-style-position: inside;
+            margin-left: 10px;
+        }
+
+        .job-details li {
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        /* Two Column Layout for Education & Certs */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .job-header {
+                flex-direction: column;
+            }
+        }
+
+        .edu-card, .cert-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            height: 100%;
+        }
+
+        .edu-title {
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+
+        .cert-item {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        
+        .cert-item:last-child {
+            border-bottom: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Abhijeet Bhatt</h1>
+        <div class="subtitle">Software Engineer | Full Stack & Cloud Enthusiast</div>
+        
+        <div class="contact-info">
+            <a href="mailto:Abhijeet.bhatt@wipro.com">📧 Abhijeet.bhatt@wipro.com</a>
+            <a href="tel:+919628958030">📱 +91 9628958030</a>
+            <span>📍 Kanpur, India</span>
+        </div>
+    </header>
+
+    <section class="summary">
+        <p>
+            [cite_start]Hard-working and passionate engineer with a strong interest in software development[cite: 2]. 
+            [cite_start]Detail-oriented with a problem-solving mindset, striving for excellence in every project[cite: 3]. 
+            Committed to delivering impactful solutions that meet client needs, with expertise in Backend Development, 
+            [cite_start]Database Administration, and Cloud Operations[cite: 5, 9].
+        </p>
+    </section>
+
+    <section>
+        [cite_start]<h2>Technical Skills [cite: 63]</h2>
+        <div class="skills-grid">
+            <span class="skill-tag">SQL & PostgreSQL</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">.NET</span>
+            <span class="skill-tag">AWS & Azure</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">ELK Stack</span>
+            <span class="skill-tag">Full Stack Development</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Professional Experience</h2>
+
+        <article class="job-card">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Backend Development & DBA (RAITT Team)</div>
+                    <div class="company">Wipro | Telefonica Project</div>
+                </div>
+                [cite_start]<div class="date">Dec 2024 - Present [cite: 10]</div>
+            </div>
+            <div class="job-details">
+                <ul>
+                    [cite_start]<li>Designed and optimized PostgreSQL queries; performed indexing, partitioning, and performance tuning[cite: 11].</li>
+                    [cite_start]<li>Managed database backups, recovery strategies, and high availability for mission-critical systems[cite: 12].</li>
+                    [cite_start]<li>Implemented GCP monitoring solutions and ELK dashboards for real-time log analysis[cite: 13, 14].</li>
+                    [cite_start]<li>Automated backend processes using Python scripts to improve operational efficiency[cite: 15].</li>
+                    [cite_start]<li>Collaborated with cross-functional teams to troubleshoot and optimize backend services in live environments[cite: 19].</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="job-card">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Full Stack & Database Support (UOA/Legal Team)</div>
+                    <div class="company">Wipro | BP Project</div>
+                </div>
+                [cite_start]<div class="date">Dec 2021 - Nov 2024 [cite: 25]</div>
+            </div>
+            <div class="job-details">
+                <ul>
+                    [cite_start]<li>Designed and developed user-friendly interfaces using Angular for legal team requirements[cite: 27].</li>
+                    [cite_start]<li>Optimized SQL queries and performed database maintenance (indexing, partitioning)[cite: 29, 30].</li>
+                    [cite_start]<li>Analyzed and resolved slow-performing queries using execution plans[cite: 33].</li>
+                    [cite_start]<li>Diagnosed and resolved production issues, ensuring minimal downtime[cite: 38].</li>
+                    [cite_start]<li>Managed version control using Git to maintain code quality[cite: 40].</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="job-card">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Entry-Level Cloud Engineer</div>
+                    <div class="company">AWS Project</div>
+                </div>
+                [cite_start]<div class="date">May 2022 - Aug 2023 [cite: 49]</div>
+            </div>
+            <div class="job-details">
+                <ul>
+                    [cite_start]<li>Gained hands-on experience in cloud deployments and Kubernetes orchestration[cite: 49].</li>
+                    [cite_start]<li>Implemented scalable solutions on bare-metal infrastructure[cite: 50].</li>
+                </ul>
+            </div>
+        </article>
+    </section>
+
+    <section>
+        <h2>Internships</h2>
+        <article class="job-card">
+            <div class="job-header">
+                <div class="job-title">Ethical Hacking Intern</div>
+                <div class="company">IIT Kanpur</div>
+                [cite_start]<div class="date">May 2019 - July 2019 [cite: 52, 53]</div>
+            </div>
+            <div class="job-details">
+                <ul>
+                    [cite_start]<li>Used Burp Suite for security testing to find backdoors in APIs and websites[cite: 53].</li>
+                    [cite_start]<li>Performed PEN testing operations (SQL Injection, XSS) to evaluate system security[cite: 54].</li>
+                </ul>
+            </div>
+        </article>
+        
+        <article class="job-card">
+            <div class="job-header">
+                <div class="job-title">Application Development Intern</div>
+                <div class="company">Lohia Corp.</div>
+                [cite_start]<div class="date">March 2019 - May 2019 [cite: 56]</div>
+            </div>
+            <div class="job-details">
+                <ul>
+                    [cite_start]<li>Developed a phone directory application using Excel VBA and database integration[cite: 57].</li>
+                    [cite_start]<li>Delivered a functional tool that improved operational efficiency[cite: 60].</li>
+                </ul>
+            </div>
+        </article>
+    </section>
+
+    <div class="grid-2">
+        <section>
+            <h2>Education</h2>
+            <div class="edu-card">
+                <div style="margin-bottom: 20px;">
+                    <div class="edu-title">M. Tech Software Systems</div>
+                    <div>Birla Institute of Technology, Pilani</div>
+                    [cite_start]<div class="date">2022 - 2025 [cite: 65, 66, 68]</div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <div class="edu-title">Bachelor of Computer Application (BCA)</div>
+                    <div>PSIT Kanpur</div>
+                    [cite_start]<div class="date">2018 - 2021 [cite: 70, 71]</div>
+                    [cite_start]<div class="date">Cumulative GPA: 7/10 [cite: 80]</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <div class="cert-card">
+                <div class="cert-item">
+                    <strong>AWS Certified Developer - Associate</strong><br>
+                    [cite_start]<small>Exp: April 2026 [cite: 86]</small>
+                </div>
+                <div class="cert-item">
+                    <strong>AWS Certified Cloud Practitioner</strong><br>
+                    [cite_start]<small>Exp: Oct 2025 [cite: 87]</small>
+                </div>
+                <div class="cert-item">
+                    <strong>Azure Fundamentals (AZ-900)</strong><br>
+                    [cite_start]<small>Microsoft 2022 [cite: 88, 90]</small>
+                </div>
+                <div class="cert-item">
+                    <strong>Google Cloud Platform</strong><br>
+                    [cite_start]<small>Qwiklabs [cite: 85]</small>
+                </div>
+                <div class="cert-item">
+                    <strong>Angular Certification</strong><br>
+                    [cite_start]<small>HackerRank [cite: 83]</small>
+                </div>
+                <div class="cert-item">
+                    <strong>IT Security: Defense against the digital dark arts</strong><br>
+                    [cite_start]<small>Coursera (Google) 2020 [cite: 82]</small>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Abhijeet Bhatt. Built for Interview Showcase.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
